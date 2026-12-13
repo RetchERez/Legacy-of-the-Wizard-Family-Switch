@@ -1,0 +1,12 @@
+start id=0 map=16 life=99 magic=99 ladder=0 jump=0 block=0
+swap 1 expected 1 actual 1 bank 39 HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 2 expected 2 actual 2 bank 3A HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 3 expected 3 actual 3 bank 3B HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 4 expected 4 actual 4 bank 3C HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 5 expected 0 actual 0 bank 38 HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 6 expected 4 actual 4 bank 3C HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 7 expected 3 actual 3 bank 3B HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 8 expected 2 actual 2 bank 3A HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 9 expected 1 actual 1 bank 39 HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+swap 10 expected 0 actual 0 bank 38 HP 99 MP 99 pos 0/60/160 map 3/16 latch 0 guard 0 0 0
+errors=0

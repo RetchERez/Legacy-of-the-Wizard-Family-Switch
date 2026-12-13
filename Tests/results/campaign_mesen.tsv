@@ -1,0 +1,20 @@
+PASS entry frame 1710 0,0,0,64,112,96,99,50,0,0,0
+PASS Pochi frame 1730 4,0,0,64,112,96,99,50,0,0,0
+PASS Lyll frame 2247 3,0,0,64,112,95,99,50,0,0,0
+PASS land frame 2387 3,0,1,132,67,93,99,50,0,0,0
+PASS Pochi lower frame 2907 4,0,1,128,80,87,99,50,0,0,0
+PASS land lower frame 3454 4,0,2,96,160,87,99,50,0,1,0
+PASS inn settled frame 3724 4,1,16,120,160,87,99,50,0,0,0
+PASS paid frame 4829 4,2,16,120,160,99,100,40,0,0,0
+PASS exit inn frame 5274 4,0,2,48,144,99,100,40,0,0,0
+PASS post-inn Lyll frame 5294 3,0,2,48,144,97,100,40,0,0,0
+PASS post-inn cycle 1 frame 5676 4,0,2,272,128,97,100,40,0,0,0
+PASS post-inn cycle 2 frame 5696 0,0,2,272,128,97,100,40,0,0,0
+PASS post-inn cycle 3 frame 5716 1,0,2,272,128,97,100,40,0,0,0
+PASS post-inn cycle 4 frame 5736 2,0,2,272,128,97,100,40,0,0,0
+PASS post-inn cycle 5 frame 5756 3,0,2,272,128,97,100,40,0,0,0
+PASS airborne frame 5761 3,0,2,267,100,97,100,40,0,0,1
+PASS airborne blocked frame 5766 3,0,2,267,78,97,100,40,0,0,1
+PASS landed frame 5866 3,0,2,267,128,97,100,40,0,0,0
+PASS grounded retry passed frame 5886 2,0,2,267,128,97,100,40,0,0,0
+differences=0

@@ -1,11 +1,18 @@
-# Validation
+# Quick Swap validation
 
-Build from the clean USA ROM using Source/build.py. Run the included controller-driven Mesen 2.2.1 smoke test with:
+Build the ROM using Source/build.py, then run Source/verify.py against the clean original ROM to independently verify the exact release IPS, ZIP, and target hashes.
+
+## Native Mesen tests
+
+Use Mesen 2.2.1 and an absolute path to the patched ROM.
 
     Mesen --testrunner /path/to/build/prototype.nes /path/to/Tests/smoke.lua
+    Mesen --testrunner /path/to/build/prototype.nes /path/to/Tests/hold.lua
 
-Inspect smoke.tsv in the emulator's output directory for errors=0. This test exercises the original start sequence and all ten adjacent forward/backward switches without gameplay RAM writes.
+Inspect the output TSV files for errors=0, not process exit alone. The smoke test performs ten native adjacent transitions from boot with no gameplay RAM writes. The hold test verifies 23 deliberate input phases and seven transitions, including release filtering, both directions and simultaneous-button rejection.
 
-Prior QA also covered input filtering, equipment conservation, native consumables, death and Continue, milestone passwords, crown guardian progression, both optional patch combinations, individual boss victories and the original ending. A 5,886-frame continuous early-game replay matched at 19 checkpoints in Mesen and FCEUX Libretro. See Readme.txt for details and limitations. Boss victories were fixture-based. A complete uninterrupted campaign and the desktop FCEUX GUI remain unverified.
+## Recorded evidence
 
-The release ZIP and source build target the same final ROM, CRC32 371237BF. The exact release IPS is in Releases/.
+The results directory includes selected original test logs for switching, input handling, consumable and Continue behavior, equipment conservation, both optional-patch byte checks and the 19-checkpoint continuous exploration run, plus the new corrected media capture summary.
+
+Controlled fixtures were used for the equipment, consumable, Continue and boss-victory tests. The full campaign and desktop FCEUX GUI remain unverified; the independent Libretro core passed targeted testing. Readme.txt documents the exact scope and remaining limitations. No original ROM, emulator binary, save state or third-party patch is distributed.
