@@ -1,0 +1,4 @@
+Standalone CRC32: 371237BF
+IPS exact reproduction: PASS
+sorcerer: 0 overlapping offsets, both orders identical, CRC32 CE57684D
+randomizer: 0 overlapping offsets, both orders identical, CRC32 3C99CCD2

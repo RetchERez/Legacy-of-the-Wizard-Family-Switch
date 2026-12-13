@@ -1,0 +1,17 @@
+PASS native Xemn fixture
+phase swap frame 750
+PASS switched before death
+PASS current inventory before death
+phase death frame 770
+phase gameover frame 1023
+PASS Continue restores last-home inventory only
+PASS Continue restores last-home gold and keys
+PASS Continue clears equipment
+phase select frame 1187
+PASS native Xemn selection after Continue
+phase equip frame 1314
+PASS returned to overworld after Continue
+phase after frame 1794
+PASS switch after Continue
+PASS stale preferences cannot recreate rolled-back items
+errors=0

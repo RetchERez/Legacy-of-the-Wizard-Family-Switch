@@ -1,0 +1,2 @@
+8fdf2740e3705ef8d0ab9b2b60764c7f881eb4476db49b0e436a2ad1d59ef350  Releases/Legacy_of_the_Wizard_Quick_Swap_v1.0.zip
+4aa2cb7b67a89d22d6271a1ff1170c6098f423e2edb0a09359d8e21ce3047647  Releases/Legacy_of_the_Wizard_Quick_Swap_v1.0.ips

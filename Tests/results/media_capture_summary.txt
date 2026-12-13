@@ -1,0 +1,12 @@
+Corrected capture, ROM CRC32 371237BF, FCEUX Libretro core.
+Native boot and controller inputs only. No gameplay RAM writes.
+Frame 750 Xemn HP 99 MP 99 position 0/60/160 map 3/16
+Frame 798 Meyna HP 99 MP 99 position 0/60/160 map 3/16
+Frame 822 Roas HP 99 MP 99 position 0/60/160 map 3/16
+Frame 846 Lyll HP 99 MP 99 position 0/60/160 map 3/16
+Frame 870 Pochi HP 99 MP 99 position 0/60/160 map 3/16
+Frame 894 Xemn HP 99 MP 99 position 0/60/160 map 3/16
+144 native capture frames, stride 2, 72 samples, 15 FPS average playback, 4.8 seconds, 512x480 nearest-neighbor.
+Six distinct captured frames, with identical consecutive samples coalesced into six 800 ms holds.
+Public screenshot pixels and GIF frame pixels were checked against the captured indexed-pixel CRC32 values before lossless encoding.
+No invulnerability flicker in this recording.

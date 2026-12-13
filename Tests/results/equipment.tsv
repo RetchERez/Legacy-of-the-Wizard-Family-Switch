@@ -1,0 +1,13 @@
+fixture seeded all 16 item types once; Xemn glove/armor/crystal; HP71 MP43 gold22 keys12
+1 char=1 gear=00/04/06 HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+2 char=2 gear=0F/0E/06 HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+3 char=3 gear=02/06/05 HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+4 char=4 gear=09/0A/0B HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+5 char=0 gear=03/01/0D HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+6 char=4 gear=09/0A/0B HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+7 char=3 gear=02/06/05 HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+8 char=2 gear=0F/0E/06 HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+9 char=1 gear=00/04/06 HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+10 char=0 gear=03/01/0D HP=71 MP=43 gold=22 keys=12 guard=0,0,0,0,0,0,0,0,0,0,0 latch=0
+SELECT alone: selected slot=0 char=0
+errors=0

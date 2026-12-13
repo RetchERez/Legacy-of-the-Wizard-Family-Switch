@@ -1,0 +1,31 @@
+transition frame=761 0->1
+PASS hold A 180 frames expected=1 actual=1 latch=2
+PASS one frame release expected=1 actual=1 latch=3
+PASS bounce A expected=1 actual=1 latch=2
+PASS two frame release expected=1 actual=1 latch=4
+PASS bounce A again expected=1 actual=1 latch=2
+PASS direct A to B without release expected=1 actual=1 latch=2
+PASS release SELECT with B held expected=1 actual=1 latch=2
+PASS repress SELECT with B held expected=1 actual=1 latch=2
+PASS stable release expected=1 actual=1 latch=5
+transition frame=1210 1->0
+PASS hold B 180 frames expected=0 actual=0 latch=2
+PASS stable release expected=0 actual=0 latch=5
+transition frame=1396 0->4
+PASS previous wrap expected=4 actual=4 latch=2
+PASS stable release expected=4 actual=4 latch=5
+transition frame=1407 4->0
+PASS next wrap expected=0 actual=0 latch=2
+PASS stable release expected=0 actual=0 latch=5
+PASS both buttons ignored expected=0 actual=0 latch=2
+PASS stable release expected=0 actual=0 latch=5
+transition frame=1429 0->1
+PASS next after both buttons expected=1 actual=1 latch=2
+PASS stable release expected=1 actual=1 latch=5
+transition frame=1440 1->2
+PASS next with SELECT still held expected=2 actual=2 latch=2
+PASS stable release expected=2 actual=2 latch=5
+transition frame=1451 2->3
+PASS next with SELECT still held expected=3 actual=3 latch=2
+PASS release all expected=3 actual=3 latch=0
+transitions=7 errors=0

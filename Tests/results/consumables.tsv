@@ -1,0 +1,24 @@
+PASS native Xemn fixture
+phase swapout frame 750
+PASS switched to Meyna
+PASS both consumables conserved
+phase swapback frame 770
+PASS restored Xemn magic bottle
+phase bottle frame 790
+PASS native magic bottle restored MP to 99
+PASS magic bottle consumed
+phase elixirout frame 1040
+PASS consumed magic bottle not restored on switch
+phase elixirback frame 1060
+PASS remembered bottle not resurrected; elixir available
+phase death frame 1080
+PASS native elixir healed after death
+PASS elixir consumed
+phase ack frame 1506
+phase finalout frame 1626
+PASS switched after elixir resurrection
+PASS consumed items absent after resurrection switch
+phase finalback frame 1646
+PASS switched back after resurrection
+PASS consumed items absent on remembered loadout
+errors=0
