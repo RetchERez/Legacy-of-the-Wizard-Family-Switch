@@ -1,0 +1,19 @@
+*.nes
+*.unf
+*.unif
+*.fds
+*.zip
+*.7z
+*.rar
+*.sav
+*.state
+*.mss
+*.log
+__pycache__/
+build/
+private-inputs/
+*.so
+*.dll
+*.dylib
+# Approved patch-only distribution archive
+!Releases/Legacy_of_the_Wizard_Quick_Swap_v1.0.zip
