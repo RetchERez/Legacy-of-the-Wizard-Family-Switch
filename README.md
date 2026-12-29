@@ -88,3 +88,7 @@ Special thanks to **Lord Tom (Thomas Seufert)** for his complete annotated Legac
 Additional thanks to 8-bit fan, clymax, Data Crystal, and the NES ROM hacking community.
 
 No original ROMs, emulator binaries, full disassembly or third-party patches are distributed.
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
